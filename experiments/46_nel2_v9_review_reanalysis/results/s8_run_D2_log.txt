@@ -1,0 +1,4 @@
+D2 0 reproduction diff 0.0 joint train/val 20000 5482 {'MoNIG': 206.61, 'mean': 166.65, 'median': 9.06, 'gate_MoNIG': 8.71, 'gate_median': 8.51, 'trimmed_mean': 9.36, 'huber': 9.41, 'brooks_iyengar': 9.22, 'MoNIG_full': 733.36}
+D2 1 reproduction diff 0.0 joint train/val 20000 5482 {'MoNIG': 98.81, 'mean': 131.36, 'median': 8.47, 'gate_MoNIG': 9.64, 'gate_median': 8.37, 'trimmed_mean': 8.8, 'huber': 8.79, 'brooks_iyengar': 8.83, 'MoNIG_full': 795.07}
+D2 2 reproduction diff 0.0 joint train/val 20000 5482 {'MoNIG': 628.14, 'mean': 128.94, 'median': 8.39, 'gate_MoNIG': 32.57, 'gate_median': 7.9, 'trimmed_mean': 8.72, 'huber': 8.74, 'brooks_iyengar': 8.55, 'MoNIG_full': 951.06}
+done

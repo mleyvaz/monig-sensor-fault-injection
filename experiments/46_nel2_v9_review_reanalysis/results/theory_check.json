@@ -1,0 +1,51 @@
+{
+ "n_configurations": 20000,
+ "prop1_max_rel_diff_fused": 1.7672876183899402e-13,
+ "prop1_max_rel_diff_disagreement": 3.9461687139095737e-13,
+ "prop1_sources_at_least_as_uncertain": true,
+ "cor1_size_under_P0": 0.05,
+ "cor1_power_under_P1": 0.05,
+ "cor1_prefusion_D_size": 0.05,
+ "cor1_prefusion_D_power": 0.9454,
+ "prop2": {
+  "limit_loc": 0.6666666666666666,
+  "limit_ale": 1.8888888888888888,
+  "limit_epi": 0.0,
+  "path": [
+   {
+    "n": 30,
+    "loc": 0.48177214556350934,
+    "ale": 1.3735660881356,
+    "epi": 0.04162321479198788
+   },
+   {
+    "n": 300,
+    "loc": 0.6149365920074504,
+    "ale": 1.5789312794963446,
+    "epi": 0.005210994321770114
+   },
+   {
+    "n": 3000,
+    "loc": 0.6969125380227106,
+    "ale": 1.8215309824627177,
+    "epi": 0.0006065704237305088
+   },
+   {
+    "n": 30000,
+    "loc": 0.6648856266129203,
+    "ale": 1.894704802118269,
+    "epi": 6.315051168610702e-05
+   },
+   {
+    "n": 300000,
+    "loc": 0.6662812381374055,
+    "ale": 1.888337775260402,
+    "epi": 6.294396306904938e-06
+   }
+  ]
+ },
+ "prop3_max_rel_diff_closed_form": 3.7089567167822284e-13,
+ "prop3_source_and_fused_variances_exist_for_all_t_ge_1": true,
+ "prop3_exclusion_condition_matches": true,
+ "prop3_v8_domain_sources_without_finite_variance_at_t1": 1.0
+}

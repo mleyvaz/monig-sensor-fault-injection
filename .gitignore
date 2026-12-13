@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/raw/
+experiments/48_nel2_v11_injection/logs/
+experiments/48_nel2_v11_injection/results/48b/*_rows.npz
+experiments/48_nel2_v11_injection/results/48c/*_rows.npz
+third_party/
+experiments/46_nel2_v9_review_reanalysis/results/rows/s8_*.npz
+experiments/42_nel2_senseurcity/cache/
+experiments/48_nel2_v11_injection/results/*.part

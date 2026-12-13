@@ -1,0 +1,793 @@
+{
+ "s8": {
+  "D1": {
+   "n_episodes": 59,
+   "largest_episode_share": 0.588957055214724,
+   "pairs": {
+    "gate_median-MoNIG-rmse": {
+     "pooled": -93.48566514230687,
+     "without_largest_episode": -148.3278707457313,
+     "loo_min": -148.3278707457313,
+     "loo_max": -5.990947222072966,
+     "jackknife_se": 102.4349547847269,
+     "episode_weighted_mean_abs_diff": -17.152465916648335,
+     "row_weighted_mean_abs_diff": -5.972003031229587
+    },
+    "gate_median-MoNIG-medae": {
+     "pooled": -0.18388979604323108,
+     "without_largest_episode": -1.5244687620186488,
+     "loo_min": -1.5244687620186488,
+     "loo_max": -0.1101706578843289,
+     "jackknife_se": 1.322438801517173,
+     "episode_weighted_mean_abs_diff": -17.152465916648335,
+     "row_weighted_mean_abs_diff": -5.972003031229587
+    },
+    "gate_median-median-rmse": {
+     "pooled": 0.02415376549299797,
+     "without_largest_episode": 0.05046321540926879,
+     "loo_min": 0.013231122259394823,
+     "loo_max": 0.05046321540926879,
+     "jackknife_se": 0.032577556744359824,
+     "episode_weighted_mean_abs_diff": 0.025797647436753588,
+     "row_weighted_mean_abs_diff": 0.012645076417663326
+    },
+    "gate_median-median-medae": {
+     "pooled": 0.0,
+     "without_largest_episode": -0.002402867273588072,
+     "loo_min": -0.011239196851213329,
+     "loo_max": 0.02099951081932261,
+     "jackknife_se": 0.03097119621448859,
+     "episode_weighted_mean_abs_diff": 0.025797647436753588,
+     "row_weighted_mean_abs_diff": 0.012645076417663326
+    },
+    "gate_median-MoNIG_full-rmse": {
+     "pooled": -69.37288034582843,
+     "without_largest_episode": -110.59812606919382,
+     "loo_min": -110.59812606919382,
+     "loo_max": -41.323690503235795,
+     "jackknife_se": 50.7685067960763,
+     "episode_weighted_mean_abs_diff": -43.74464323418459,
+     "row_weighted_mean_abs_diff": -16.323183268159415
+    },
+    "gate_median-MoNIG_full-medae": {
+     "pooled": -3.4311030326524303,
+     "without_largest_episode": -22.64655349229497,
+     "loo_min": -22.64655349229497,
+     "loo_max": -3.4030073171355895,
+     "jackknife_se": 18.899190705327953,
+     "episode_weighted_mean_abs_diff": -43.74464323418459,
+     "row_weighted_mean_abs_diff": -16.323183268159415
+    },
+    "gate_median-brooks_iyengar-rmse": {
+     "pooled": 0.11464012655936973,
+     "without_largest_episode": 0.28710929484683945,
+     "loo_min": 0.07231474359294321,
+     "loo_max": 0.28710929484683945,
+     "jackknife_se": 0.18023511089338148,
+     "episode_weighted_mean_abs_diff": 0.16053176630469285,
+     "row_weighted_mean_abs_diff": 0.06540994598201166
+    },
+    "gate_median-brooks_iyengar-medae": {
+     "pooled": -0.0823779401897391,
+     "without_largest_episode": -0.036693353718050936,
+     "loo_min": -0.1406590662506204,
+     "loo_max": -0.036693353718050936,
+     "jackknife_se": 0.1172413250207657,
+     "episode_weighted_mean_abs_diff": 0.16053176630469285,
+     "row_weighted_mean_abs_diff": 0.06540994598201166
+    }
+   },
+   "per_seed": {
+    "seed0": {
+     "bi": {
+      "fallback_clean": 0.00010944910616563298,
+      "fallback_fault": 0.0,
+      "coverage_healthy_clean": 0.830872465732006,
+      "coverage_healthy_fault_rows": 0.9017477562588568,
+      "coverage_faulty": 0.3212121212121212
+     },
+     "bi_sensitivity_fault": {
+      "x0.5": {
+       "rmse": 7.334007579150813,
+       "medae": 4.1539817072102005
+      },
+      "x2.0": {
+       "rmse": 7.186603822863366,
+       "medae": 4.399794327695077
+      }
+     }
+    },
+    "seed1": {
+     "bi": {
+      "fallback_clean": 3.6483035388544325e-05,
+      "fallback_fault": 0.0,
+      "coverage_healthy_clean": 0.8480168864335227,
+      "coverage_healthy_fault_rows": 0.9102503542749173,
+      "coverage_faulty": 0.6848484848484848
+     },
+     "bi_sensitivity_fault": {
+      "x0.5": {
+       "rmse": 6.573921165055102,
+       "medae": 3.4662431351625838
+      },
+      "x2.0": {
+       "rmse": 6.774811405983294,
+       "medae": 3.681591960669577
+      }
+     }
+    },
+    "seed2": {
+     "bi": {
+      "fallback_clean": 7.296607077708865e-05,
+      "fallback_fault": 0.0,
+      "coverage_healthy_clean": 0.8381143482566321,
+      "coverage_healthy_fault_rows": 0.8894662257912139,
+      "coverage_faulty": 0.42424242424242425
+     },
+     "bi_sensitivity_fault": {
+      "x0.5": {
+       "rmse": 6.3989177486284845,
+       "medae": 3.038650847304204
+      },
+      "x2.0": {
+       "rmse": 6.271394396050421,
+       "medae": 3.191011507083027
+      }
+     }
+    }
+   }
+  },
+  "D2": {
+   "n_episodes": 685,
+   "largest_episode_share": 0.011033099297893681,
+   "pairs": {
+    "gate_median-MoNIG-rmse": {
+     "pooled": -377.7496020227254,
+     "without_largest_episode": -379.476877815988,
+     "loo_min": -379.476877815988,
+     "loo_max": -233.54271783546446,
+     "jackknife_se": 144.62766959386,
+     "episode_weighted_mean_abs_diff": -107.82316838323166,
+     "row_weighted_mean_abs_diff": -99.78104742796648
+    },
+    "gate_median-MoNIG-medae": {
+     "pooled": -1.6868493167078693,
+     "without_largest_episode": -1.663847714723854,
+     "loo_min": -1.7387354113867115,
+     "loo_max": -1.663847714723854,
+     "jackknife_se": 0.11034956899251247,
+     "episode_weighted_mean_abs_diff": -107.82316838323166,
+     "row_weighted_mean_abs_diff": -99.78104742796648
+    },
+    "gate_median-median-rmse": {
+     "pooled": -0.38064152999781875,
+     "without_largest_episode": -0.38291363791766564,
+     "loo_min": -0.3978616370935253,
+     "loo_max": -0.35921163005332524,
+     "jackknife_se": 0.035794678973034816,
+     "episode_weighted_mean_abs_diff": -0.36275591293447973,
+     "row_weighted_mean_abs_diff": -0.35515208103511764
+    },
+    "gate_median-median-medae": {
+     "pooled": -0.3593595222124364,
+     "without_largest_episode": -0.3639241634471908,
+     "loo_min": -0.37326987005782186,
+     "loo_max": -0.35249438979449366,
+     "jackknife_se": 0.07140209725669744,
+     "episode_weighted_mean_abs_diff": -0.36275591293447973,
+     "row_weighted_mean_abs_diff": -0.35515208103511764
+    },
+    "gate_median-MoNIG_full-rmse": {
+     "pooled": -823.2911097231832,
+     "without_largest_episode": -827.2705126507607,
+     "loo_min": -827.2705126507607,
+     "loo_max": -818.0257371826863,
+     "jackknife_se": 30.421360427294722,
+     "episode_weighted_mean_abs_diff": -439.9240265325128,
+     "row_weighted_mean_abs_diff": -385.62935423668455
+    },
+    "gate_median-MoNIG_full-medae": {
+     "pooled": -22.31075940264705,
+     "without_largest_episode": -22.254616215732753,
+     "loo_min": -22.682563304347525,
+     "loo_max": -22.120547425933665,
+     "jackknife_se": 2.498066405758271,
+     "episode_weighted_mean_abs_diff": -439.9240265325128,
+     "row_weighted_mean_abs_diff": -385.62935423668455
+    },
+    "gate_median-brooks_iyengar-rmse": {
+     "pooled": -0.6107970102085609,
+     "without_largest_episode": -0.6145198139398786,
+     "loo_min": -0.6711273194830909,
+     "loo_max": -0.5977102255195295,
+     "jackknife_se": 0.07412106272038414,
+     "episode_weighted_mean_abs_diff": -0.614238714749576,
+     "row_weighted_mean_abs_diff": -0.6567815143185642
+    },
+    "gate_median-brooks_iyengar-medae": {
+     "pooled": -0.6458095560875527,
+     "without_largest_episode": -0.6364292871906514,
+     "loo_min": -0.6600987240874936,
+     "loo_max": -0.629951785777493,
+     "jackknife_se": 0.07189843116241446,
+     "episode_weighted_mean_abs_diff": -0.614238714749576,
+     "row_weighted_mean_abs_diff": -0.6567815143185642
+    }
+   },
+   "per_seed": {
+    "seed0": {
+     "bi": {
+      "fallback_clean": 0.0001221269631909333,
+      "fallback_fault": 0.0020060180541624875,
+      "coverage_healthy_clean": 0.573961833579332,
+      "coverage_healthy_fault_rows": 0.5966795366795367,
+      "coverage_faulty": 0.002976190476190476
+     },
+     "bi_sensitivity_fault": {
+      "x0.5": {
+       "rmse": 8.64117226643334,
+       "medae": 7.032808865164585
+      },
+      "x2.0": {
+       "rmse": 9.369626334144854,
+       "medae": 8.151945106779593
+      }
+     }
+    },
+    "seed1": {
+     "bi": {
+      "fallback_clean": 7.327617791455998e-05,
+      "fallback_fault": 0.0010030090270812437,
+      "coverage_healthy_clean": 0.5912742029470981,
+      "coverage_healthy_fault_rows": 0.6172200772200772,
+      "coverage_faulty": 0.005952380952380952
+     },
+     "bi_sensitivity_fault": {
+      "x0.5": {
+       "rmse": 8.255415469589886,
+       "medae": 6.716868496795391
+      },
+      "x2.0": {
+       "rmse": 8.90672022687044,
+       "medae": 7.466032941750983
+      }
+     }
+    },
+    "seed2": {
+     "bi": {
+      "fallback_clean": 0.00014655235582911996,
+      "fallback_fault": 0.0020060180541624875,
+      "coverage_healthy_clean": 0.6009571264572364,
+      "coverage_healthy_fault_rows": 0.6362934362934363,
+      "coverage_faulty": 0.008928571428571428
+     },
+     "bi_sensitivity_fault": {
+      "x0.5": {
+       "rmse": 7.970329139817497,
+       "medae": 6.826308700805297
+      },
+      "x2.0": {
+       "rmse": 8.672971931939621,
+       "medae": 7.46830896629279
+      }
+     }
+    }
+   }
+  }
+ },
+ "intel": {
+  "31_o0_seed0": {
+   "bi": {
+    "fallback_clean": 0.045013850415512466,
+    "fallback_fault": 0.1488434461951056,
+    "coverage_healthy_clean": 0.7452908587257617,
+    "coverage_healthy_fault_rows": 0.7794832681857183,
+    "coverage_faulty": 0.011296882060551287
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 17.020940091270216,
+     "medae": 0.40340470275878815
+    },
+    "x2.0": {
+     "rmse": 3.16470791855995,
+     "medae": 0.3942975830078126
+    }
+   }
+  },
+  "31_o0_seed1": {
+   "bi": {
+    "fallback_clean": 0.018698060941828253,
+    "fallback_fault": 0.1092859537378478,
+    "coverage_healthy_clean": 0.6882271468144044,
+    "coverage_healthy_fault_rows": 0.7610830393745829,
+    "coverage_faulty": 0.015589697243560777
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 16.315094897464675,
+     "medae": 0.4845434724044786
+    },
+    "x2.0": {
+     "rmse": 4.133016496038231,
+     "medae": 0.47367373352050635
+    }
+   }
+  },
+  "31_o0_seed2": {
+   "bi": {
+    "fallback_clean": 0.009002770083102494,
+    "fallback_fault": 0.11699631243714381,
+    "coverage_healthy_clean": 0.6790858725761773,
+    "coverage_healthy_fault_rows": 0.7302888740585375,
+    "coverage_faulty": 0.006552191595119747
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 18.536113139203028,
+     "medae": 0.6602737136840844
+    },
+    "x2.0": {
+     "rmse": 3.549321911296133,
+     "medae": 0.6487647521972661
+    }
+   }
+  },
+  "31_o1_seed0": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.0044444444444444444,
+    "coverage_healthy_clean": 0.9760755508919202,
+    "coverage_healthy_fault_rows": 0.9819341126461212,
+    "coverage_faulty": 0.018337408312958436
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 2.629865561807178,
+     "medae": 0.4722357269287105
+    },
+    "x2.0": {
+     "rmse": 5.5671775516212465,
+     "medae": 0.5011773695373574
+    }
+   }
+  },
+  "31_o1_seed1": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.004814814814814815,
+    "coverage_healthy_clean": 0.9733473242392445,
+    "coverage_healthy_fault_rows": 0.9801275239107332,
+    "coverage_faulty": 0.014669926650366748
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 4.088953013182277,
+     "medae": 0.6418744819641109
+    },
+    "x2.0": {
+     "rmse": 6.522004832700798,
+     "medae": 0.7049633567810059
+    }
+   }
+  },
+  "31_o1_seed2": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.005185185185185185,
+    "coverage_healthy_clean": 0.9722980062959077,
+    "coverage_healthy_fault_rows": 0.979489904357067,
+    "coverage_faulty": 0.01784841075794621
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 4.1770394977944765,
+     "medae": 0.4571330057144145
+    },
+    "x2.0": {
+     "rmse": 3.8277831262730952,
+     "medae": 0.5066987632751445
+    }
+   }
+  },
+  "31_o2_seed0": {
+   "bi": {
+    "fallback_clean": 0.0043859649122807015,
+    "fallback_fault": 0.12505562972852693,
+    "coverage_healthy_clean": 0.5905701754385965,
+    "coverage_healthy_fault_rows": 0.680603066007855,
+    "coverage_faulty": 0.002094554159186116
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 6.815658426297815,
+     "medae": 0.266479669437409
+    },
+    "x2.0": {
+     "rmse": 1.7717223920054121,
+     "medae": 0.2558784226989772
+    }
+   }
+  },
+  "31_o2_seed1": {
+   "bi": {
+    "fallback_clean": 0.013157894736842105,
+    "fallback_fault": 0.1886960391633289,
+    "coverage_healthy_clean": 0.5392543859649123,
+    "coverage_healthy_fault_rows": 0.6481692639047257,
+    "coverage_faulty": 0.0
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 8.451009960008232,
+     "medae": 0.2653284795379669
+    },
+    "x2.0": {
+     "rmse": 1.6953295225640994,
+     "medae": 0.2624239872283951
+    }
+   }
+  },
+  "31_o2_seed2": {
+   "bi": {
+    "fallback_clean": 0.0043859649122807015,
+    "fallback_fault": 0.1606586559857588,
+    "coverage_healthy_clean": 0.5359649122807018,
+    "coverage_healthy_fault_rows": 0.6614721905485873,
+    "coverage_faulty": 0.002094554159186116
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 4.180129207712127,
+     "medae": 0.285917691562652
+    },
+    "x2.0": {
+     "rmse": 1.6181311542782433,
+     "medae": 0.27101089782714993
+    }
+   }
+  },
+  "45_o0_seed0": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.0028517110266159697,
+    "coverage_healthy_clean": 0.8776764282285165,
+    "coverage_healthy_fault_rows": 0.835775257994649,
+    "coverage_faulty": 0.3051291651067016
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 2.150876091424981,
+     "medae": 0.7595423711547866
+    },
+    "x2.0": {
+     "rmse": 1.9664716336411783,
+     "medae": 0.7506687745297072
+    }
+   }
+  },
+  "45_o0_seed1": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.00903041825095057,
+    "coverage_healthy_clean": 0.9081453032485197,
+    "coverage_healthy_fault_rows": 0.86628869919735,
+    "coverage_faulty": 0.06963684013478098
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 2.830254466722361,
+     "medae": 0.7771190383949307
+    },
+    "x2.0": {
+     "rmse": 2.207763306306131,
+     "medae": 0.9184319862365733
+    }
+   }
+  },
+  "45_o0_seed2": {
+   "bi": {
+    "fallback_clean": 0.003040486477836454,
+    "fallback_fault": 0.07984790874524715,
+    "coverage_healthy_clean": 0.8427908465354457,
+    "coverage_healthy_fault_rows": 0.7986367690151611,
+    "coverage_faulty": 0.05204043429427181
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 4.109579146197847,
+     "medae": 0.5892625869293227
+    },
+    "x2.0": {
+     "rmse": 2.0020402256894902,
+     "medae": 0.5543886410064722
+    }
+   }
+  },
+  "45_o1_seed0": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.01046418030587604,
+    "coverage_healthy_clean": 0.8974580579562786,
+    "coverage_healthy_fault_rows": 0.8691622619651003,
+    "coverage_faulty": 0.06281094527363185
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 2.245958407990223,
+     "medae": 0.35581858215331863
+    },
+    "x2.0": {
+     "rmse": 2.312404013626435,
+     "medae": 0.3796112579345703
+    }
+   }
+  },
+  "45_o1_seed1": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.012610678830158305,
+    "coverage_healthy_clean": 0.9170818505338079,
+    "coverage_healthy_fault_rows": 0.883933096806893,
+    "coverage_faulty": 0.07276119402985075
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 5.445410916953104,
+     "medae": 0.5051492155342068
+    },
+    "x2.0": {
+     "rmse": 3.05380184807967,
+     "medae": 0.501685472106935
+    }
+   }
+  },
+  "45_o1_seed2": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.014220552723370002,
+    "coverage_healthy_clean": 0.8686324351804778,
+    "coverage_healthy_fault_rows": 0.8477300702338716,
+    "coverage_faulty": 0.06716417910447761
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 2.7611622472405157,
+     "medae": 0.43421797645568816
+    },
+    "x2.0": {
+     "rmse": 1.8920369418566958,
+     "medae": 0.45508184251403705
+    }
+   }
+  },
+  "45_o2_seed0": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.0007662835249042146,
+    "coverage_healthy_clean": 0.8998456790123457,
+    "coverage_healthy_fault_rows": 0.8624740124740125,
+    "coverage_faulty": 0.1131195335276968
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 2.127641926968473,
+     "medae": 0.5990430075157551
+    },
+    "x2.0": {
+     "rmse": 2.029297033755392,
+     "medae": 0.6392253704528823
+    }
+   }
+  },
+  "45_o2_seed1": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.0007662835249042146,
+    "coverage_healthy_clean": 0.9113425925925925,
+    "coverage_healthy_fault_rows": 0.8755717255717256,
+    "coverage_faulty": 0.11049562682215744
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 2.0057553359001186,
+     "medae": 0.5764742650241867
+    },
+    "x2.0": {
+     "rmse": 2.047836899647186,
+     "medae": 0.6295030632019039
+    }
+   }
+  },
+  "45_o2_seed2": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.0019157088122605363,
+    "coverage_healthy_clean": 0.9031635802469136,
+    "coverage_healthy_fault_rows": 0.8859667359667359,
+    "coverage_faulty": 0.11020408163265306
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 2.40477885135643,
+     "medae": 0.4788813989649334
+    },
+    "x2.0": {
+     "rmse": 2.081144411681606,
+     "medae": 0.4336612525217163
+    }
+   }
+  },
+  "47_o0_seed0": {
+   "bi": {
+    "fallback_clean": 0.0010940919037199124,
+    "fallback_fault": 0.10274869109947644,
+    "coverage_healthy_clean": 0.8648015004688965,
+    "coverage_healthy_fault_rows": 0.8742006132282085,
+    "coverage_faulty": 0.08382923673997413
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 7.754586639849319,
+     "medae": 0.3638460003652071
+    },
+    "x2.0": {
+     "rmse": 1.2078467203816075,
+     "medae": 0.49425645389557005
+    }
+   }
+  },
+  "47_o0_seed1": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.05006544502617801,
+    "coverage_healthy_clean": 0.8865582994685839,
+    "coverage_healthy_fault_rows": 0.8943495400788436,
+    "coverage_faulty": 0.08615782664941785
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 11.280770058139392,
+     "medae": 0.3221527919387821
+    },
+    "x2.0": {
+     "rmse": 1.167837660982932,
+     "medae": 0.3758751172256485
+    }
+   }
+  },
+  "47_o0_seed2": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.030104712041884817,
+    "coverage_healthy_clean": 0.8870584557674274,
+    "coverage_healthy_fault_rows": 0.9059132720105125,
+    "coverage_faulty": 0.08978007761966365
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 3.3240548275264334,
+     "medae": 0.3187070695304861
+    },
+    "x2.0": {
+     "rmse": 1.1186936054908483,
+     "medae": 0.4503124699401848
+    }
+   }
+  },
+  "47_o1_seed0": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.05926454837558015,
+    "coverage_healthy_clean": 0.9223344003939916,
+    "coverage_healthy_fault_rows": 0.9267378136717623,
+    "coverage_faulty": 0.09794672586015539
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 4.690943063394885,
+     "medae": 0.2760376726150504
+    },
+    "x2.0": {
+     "rmse": 1.1221526935140127,
+     "medae": 0.4750935150146489
+    }
+   }
+  },
+  "47_o1_seed1": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.04534094966083541,
+    "coverage_healthy_clean": 0.913962078305836,
+    "coverage_healthy_fault_rows": 0.9182770887414672,
+    "coverage_faulty": 0.08684794672586016
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 19.58205755709201,
+     "medae": 0.3257540512084951
+    },
+    "x2.0": {
+     "rmse": 8.704623346444144,
+     "medae": 0.4615984335327141
+    }
+   }
+  },
+  "47_o1_seed2": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.0567654409139593,
+    "coverage_healthy_clean": 0.9108593942378724,
+    "coverage_healthy_fault_rows": 0.9102970868185751,
+    "coverage_faulty": 0.08990011098779134
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 4.43567635325343,
+     "medae": 0.2347176666259756
+    },
+    "x2.0": {
+     "rmse": 2.425920578478407,
+     "medae": 0.4560290969848637
+    }
+   }
+  },
+  "47_o2_seed0": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.0859453993933266,
+    "coverage_healthy_clean": 0.9234863092942538,
+    "coverage_healthy_fault_rows": 0.916965023409529,
+    "coverage_faulty": 0.11986301369863013
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 0.9819004954932904,
+     "medae": 0.2928817111587527
+    },
+    "x2.0": {
+     "rmse": 1.8532553574827013,
+     "medae": 0.6721142013549812
+    }
+   }
+  },
+  "47_o2_seed1": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.051061678463094035,
+    "coverage_healthy_clean": 0.930582337061319,
+    "coverage_healthy_fault_rows": 0.9439548333792344,
+    "coverage_faulty": 0.12100456621004566
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 1.018543768011065,
+     "medae": 0.24611163494109967
+    },
+    "x2.0": {
+     "rmse": 1.5136051324926652,
+     "medae": 0.5897733334960922
+    }
+   }
+  },
+  "47_o2_seed2": {
+   "bi": {
+    "fallback_clean": 0.0,
+    "fallback_fault": 0.07583417593528817,
+    "coverage_healthy_clean": 0.9231777863478596,
+    "coverage_healthy_fault_rows": 0.9301845221702011,
+    "coverage_faulty": 0.1263318112633181
+   },
+   "bi_sensitivity_fault": {
+    "x0.5": {
+     "rmse": 1.0115425052244542,
+     "medae": 0.33356733499526925
+    },
+    "x2.0": {
+     "rmse": 1.6116440070146618,
+     "medae": 0.5429511950149539
+    }
+   }
+  }
+ }
+}

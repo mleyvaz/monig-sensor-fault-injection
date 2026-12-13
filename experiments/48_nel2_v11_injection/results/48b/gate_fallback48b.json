@@ -1,0 +1,42 @@
+{
+ "Intel": {
+  "clean_rate": 0.0,
+  "clean_windows": 213,
+  "clean_windows_affected": 0,
+  "clean_distinct_windows_affected": [],
+  "clean_max_share": 0.0,
+  "clean_mean_share_in_affected": 0.0,
+  "step10_rate": 0.0007981220657276995,
+  "step10_cells_affected": 6,
+  "step10_cells": 1065,
+  "step10_max_share": 0.2666666666666666,
+  "clean_share_by_window": {}
+ },
+ "SensEURCity": {
+  "clean_rate": 0.014843749999999998,
+  "clean_windows": 96,
+  "clean_windows_affected": 6,
+  "clean_distinct_windows_affected": [
+   "D2_w14",
+   "D2_w15"
+  ],
+  "clean_max_share": 0.5083333333333333,
+  "clean_mean_share_in_affected": 0.23749999999999996,
+  "step10_rate": 0.015593998015873014,
+  "step10_cells_affected": 84,
+  "step10_cells": 1344,
+  "step10_max_share": 0.7,
+  "clean_share_by_window": {
+   "D2_w14": [
+    0.008333333333333304,
+    0.008333333333333304,
+    0.008333333333333304
+   ],
+   "D2_w15": [
+    0.5083333333333333,
+    0.5083333333333333,
+    0.3833333333333333
+   ]
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "47/1": {
+  "rows": 569,
+  "faulty_sources": 569,
+  "removed_by_gate": 0.27240773286467485,
+  "rows_all_faulty_removed": 0.27240773286467485,
+  "days": 7
+ },
+ "47/2": {
+  "rows": 513,
+  "faulty_sources": 513,
+  "removed_by_gate": 0.24366471734892786,
+  "rows_all_faulty_removed": 0.24366471734892786,
+  "days": 5
+ },
+ "47/3": {
+  "rows": 394,
+  "faulty_sources": 394,
+  "removed_by_gate": 0.02030456852791878,
+  "rows_all_faulty_removed": 0.02030456852791878,
+  "days": 3
+ },
+ "45/1": {
+  "rows": 575,
+  "faulty_sources": 587,
+  "removed_by_gate": 0.39522998296422485,
+  "rows_all_faulty_removed": 0.3826086956521739,
+  "days": 5
+ },
+ "45/2": {
+  "rows": 575,
+  "faulty_sources": 587,
+  "removed_by_gate": 0.34071550255536626,
+  "rows_all_faulty_removed": 0.3269565217391304,
+  "days": 5
+ },
+ "45/3": {
+  "rows": 465,
+  "faulty_sources": 465,
+  "removed_by_gate": 0.16774193548387098,
+  "rows_all_faulty_removed": 0.16774193548387098,
+  "days": 3
+ },
+ "31/1": {
+  "rows": 80,
+  "faulty_sources": 80,
+  "removed_by_gate": 0.1125,
+  "rows_all_faulty_removed": 0.1125,
+  "days": 5
+ },
+ "31/2": {
+  "rows": 45,
+  "faulty_sources": 45,
+  "removed_by_gate": 0.1111111111111111,
+  "rows_all_faulty_removed": 0.1111111111111111,
+  "days": 3
+ },
+ "31/3": {
+  "rows": 32,
+  "faulty_sources": 32,
+  "removed_by_gate": 0.09375,
+  "rows_all_faulty_removed": 0.09375,
+  "days": 1
+ }
+}

@@ -1,0 +1,7 @@
+D1 0 {'clean': 27410, 'fault': 163, 'majority': 0} 0.03588852419647422 {'MoNIG': 172.31, 'mean': 180.34, 'median': 7.09, 'gate_MoNIG': 7.23, 'gate_median': 7.11, 'trimmed_mean': 6.9, 'huber': 6.87}
+D1 1 {'clean': 27410, 'fault': 163, 'majority': 0} 0.001650889054150662 {'MoNIG': 6.43, 'mean': 158.17, 'median': 6.51, 'gate_MoNIG': 6.58, 'gate_median': 6.64, 'trimmed_mean': 6.44, 'huber': 6.48}
+D1 2 {'clean': 27410, 'fault': 163, 'majority': 0} 0.021856598924215875 {'MoNIG': 19.63, 'mean': 120.4, 'median': 6.44, 'gate_MoNIG': 6.9, 'gate_median': 6.36, 'trimmed_mean': 6.17, 'huber': 6.23}
+D2 0 {'clean': 40941, 'fault': 997, 'majority': 1} 2.0915095757275257e-05 {'MoNIG': 206.61, 'mean': 166.65, 'median': 9.06, 'gate_MoNIG': 8.71, 'gate_median': 8.51, 'trimmed_mean': 9.36, 'huber': 9.41}
+D2 1 {'clean': 40941, 'fault': 997, 'majority': 1} 1.8171444451024974e-05 {'MoNIG': 98.81, 'mean': 131.36, 'median': 8.47, 'gate_MoNIG': 9.64, 'gate_median': 8.37, 'trimmed_mean': 8.8, 'huber': 8.79}
+D2 2 {'clean': 40941, 'fault': 997, 'majority': 1} 1445.248082400468 {'MoNIG': 628.14, 'mean': 128.94, 'median': 8.39, 'gate_MoNIG': 32.57, 'gate_median': 7.9, 'trimmed_mean': 8.72, 'huber': 8.74}
+{"H1": false, "H2": true, "H3": false} ['D1', 'D2']

@@ -1,0 +1,24 @@
+D2 0 {'clean': 40941, 'fault': 997, 'majority': 1} 2.0915095757275257e-05 {'MoNIG': 206.61, 'mean': 166.65, 'median': 9.06, 'gate_MoNIG': 8.71, 'gate_median': 8.51, 'trimmed_mean': 9.36, 'huber': 9.41}
+reproduction max abs diff (fault and clean RMSE, all rules): 0.0
+{
+ "unit": "64876C",
+ "direction": "D2",
+ "seed": 0,
+ "unit_flagged_minutes_in_test": 590,
+ "unit_rank_by_flagged_minutes": 1,
+ "window_minutes": 360,
+ "n_flagged_in_window": 9,
+ "longest_flagged_run": 2,
+ "nu_unit_over_median_other_on_flagged": 6.8835428465040795e-06,
+ "nu_unit_over_median_other_on_unflagged": 3.0039394435622944,
+ "unit_abs_err_on_flagged": 2005.9928248039942,
+ "monig_abs_err_on_flagged": 2.1763036303716774,
+ "gate_median_abs_err_on_flagged": 3.0240629495732776,
+ "monig_abs_err_on_unflagged": 2.1755513746177595,
+ "gate_median_abs_err_on_unflagged": 2.837700791330221,
+ "gate_removed_unit_on_flagged": 1.0,
+ "monig_ale_flagged_over_unflagged": 47.9963215401269,
+ "monig_epi_flagged_over_unflagged": 53.111027252916294,
+ "other_flagged_units_in_window": 1,
+ "reproduction_diff": 0.0
+}

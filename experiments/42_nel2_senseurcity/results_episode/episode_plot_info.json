@@ -1,0 +1,24 @@
+{
+ "A": {
+  "unit": "64876C",
+  "rows": 361,
+  "flagged": 9,
+  "nu_ratio_flagged_median": 6.8835428465040795e-06,
+  "nu_ratio_max": 0.8492340679819045,
+  "monig_abs_err_flagged_median": 2.1763036303716774,
+  "monig_abs_err_flagged_max": 13.575621391670982,
+  "gate_median_abs_err_flagged_max": 15.124733317522043,
+  "unit_pred_flagged_median": 2014.166468813375
+ },
+ "B": {
+  "unit": "42816D",
+  "rows": 121,
+  "flagged": 2,
+  "nu_ratio_flagged_median": 169647.0419357319,
+  "nu_ratio_max": 339294.08380205865,
+  "monig_abs_err_flagged_median": 2014.9530997620107,
+  "monig_abs_err_flagged_max": 4018.3797708359475,
+  "gate_median_abs_err_flagged_max": 11.16906828808942,
+  "unit_pred_flagged_median": -1266.4104521980844
+ }
+}
