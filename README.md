@@ -55,9 +55,9 @@ Python 3.11 or later (the results were computed with 3.14 on a CPU).
 | Table S10 | `48b/secondary48.json` | `secondary48.py` |
 
 **2. From the per-row predictions (minutes).** The fused and source predictions of every row (`48b/*_rows.npz`,
-`48c/*_rows.npz`) are too large for this repository and are archived at Zenodo (latest version of the record
-[10.5281/zenodo.24218044](https://doi.org/10.5281/zenodo.24218044)). Unzip that archive over the root of this
-repository, then run `analyze48b.py b`, `analyze48b.py c` and `grid48.py`. `analyze48.py` (the pre-registered
+`48c/*_rows.npz`) are too large for this repository and are archived at Zenodo
+([10.5281/zenodo.25139971](https://doi.org/10.5281/zenodo.25139971), file `per_row_predictions_v1.0.0.zip`). Unzip
+that file over the root of this repository, then run `analyze48b.py b`, `analyze48b.py c` and `grid48.py`. `analyze48.py` (the pre-registered
 analysis), `make_fig48b.py`, `secondary48.py` and `gate_fallback48b.py` need only the files already here.
 
 **3. From the raw data (hours).** Raw data are public and are not redistributed.
